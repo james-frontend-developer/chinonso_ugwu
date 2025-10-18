@@ -1,7 +1,7 @@
 use std::io;
 
 fn main() {
-    println!("Enter your energy consumption in kWh:");
+    println!("Enter your energy consumption in kilo watts /hour:");
 
     let mut input = String::new();
     io::stdin().read_line(&mut input).expect("Failed to read input");
@@ -25,8 +25,16 @@ fn main() {
     let total = consumption * rate;
 
     println!("----------------------------------");
+
+
     println!("Energy Consumption: {:.2} kWh", consumption);
+
+
     println!("Rate Applied: N{:.2} per kWh", rate);
+
+
     println!("Total Bill: N{:.2}", total);
+
+    
     println!("----------------------------------");
 }

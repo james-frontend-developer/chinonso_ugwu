@@ -1,8 +1,8 @@
 use std::io;
 
 fn main() {
-    println!("☕ Welcome to Smart Café Billing System");
-    println!("Enter your total bill amount (₦):");
+    println!(" Welcome to the  Smart Café Billing System");
+    println!("Enter youdr total bill amount (₦):");
 
     let mut input = String::new();
     io::stdin()
@@ -12,7 +12,7 @@ fn main() {
     let bill: f64 = match input.trim().parse() {
         Ok(num) => num,
         Err(_) => {
-            println!("⚠️ Invalid input. Please enter a numeric value.");
+            println!(" Invalid input. Please enter a number.");
             return;
         }
     };

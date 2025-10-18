@@ -1,7 +1,7 @@
 use std::io;
 
 fn main() {
-    println!("🌦️  Temperature Converter");
+    println!(" Temperature Converter");
     println!("Enter a temperature (e.g. 36.5C or 100F):");
 
     let mut input = String::new();
@@ -17,24 +17,34 @@ fn main() {
         match value {
             Some(c) => {
                 let f = celsius_to_fahrenheit(c);
+                
+                
+                
                 println!("Temperature: {:.2}C", c);
                 println!("Converted: {:.2}F", f);
             }
-            None => println!("⚠️ Invalid Celsius value."),
+
+
+            None => println!(" Invalid Celsius value."),
         }
     } else if input.ends_with("F") {
         // Convert Fahrenheit → Celsius
+        
+        
         let value = parse_temperature(&input, 'F');
+        
+        
+        
         match value {
             Some(f) => {
                 let c = fahrenheit_to_celsius(f);
                 println!("Temperature: {:.2}F", f);
                 println!("Converted: {:.2}C", c);
             }
-            None => println!("⚠️ Invalid Fahrenheit value."),
+            None => println!(" Invalid Fahrenheit value."),
         }
     } else {
-        println!("⚠️ Please include unit 'C' or 'F' (e.g., 36.5C or 100F).");
+        println!("Please include unit 'C' or 'F' (e.g., 36.5C or 100F).");
     }
 }
 
