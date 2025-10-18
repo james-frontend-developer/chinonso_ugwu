@@ -1,0 +1,6 @@
+[workspace]
+members = [
+  "smart_cafe", "smart_energy",
+  "weather_converter"
+]
+

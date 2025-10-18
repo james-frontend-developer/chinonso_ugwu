@@ -1,0 +1,11 @@
+# Rust build files
+/target/
+/**/target/
+
+# Cargo lock files for libraries
+Cargo.lock
+
+# Backup files
+*.log
+*.tmp
+/target
